@@ -1,1 +1,9 @@
+# Personal sandbox (not part of the project)
 sandbox
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
