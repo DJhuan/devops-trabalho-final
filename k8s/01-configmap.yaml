@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devops-api-config
+  namespace: devops-app
+  labels:
+    app: devops-api
+data:
+  APP_NAME: devops-api
+  PLATFORM: Kubernetes
+  APP_COLOR: "#326ce5"
