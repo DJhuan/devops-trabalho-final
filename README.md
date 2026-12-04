@@ -131,3 +131,4 @@ The web UI is at http://localhost:4646. Clean up with `nomad job stop -purge dev
 ├── requirements.txt              # Runtime dependencies
 └── requirements-dev.txt          # + pytest, httpx, ruff
 ```
+ADDED
