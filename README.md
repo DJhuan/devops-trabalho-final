@@ -5,6 +5,8 @@
 - Jhuan Carlos Sabaini Dassie
 - Matheus Piassi de Carvalho
 
+![Vídeo da apresentação](https://drive.google.com/file/d/1JOif8Yy8iZt1FGyYJzoKQ-mBS_LfOP5G/view?usp=drivesdk)
+
 ---
 
 ![CI/CD](https://github.com/DJhuan/devops-trabalho-final/actions/workflows/ci-cd.yml/badge.svg)
@@ -131,4 +133,3 @@ The web UI is at http://localhost:4646. Clean up with `nomad job stop -purge dev
 ├── requirements.txt              # Runtime dependencies
 └── requirements-dev.txt          # + pytest, httpx, ruff
 ```
-ADDED
