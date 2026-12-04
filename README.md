@@ -5,7 +5,7 @@
 - Jhuan Carlos Sabaini Dassie
 - Matheus Piassi de Carvalho
 
-![Vídeo da apresentação](https://drive.google.com/file/d/1JOif8Yy8iZt1FGyYJzoKQ-mBS_LfOP5G/view?usp=drivesdk)
+[Vídeo da apresentação](https://drive.google.com/file/d/1JOif8Yy8iZt1FGyYJzoKQ-mBS_LfOP5G/view?usp=drivesdk)
 
 ---
 
